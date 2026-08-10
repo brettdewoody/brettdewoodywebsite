@@ -1,7 +1,7 @@
 ---
 title: "How I Built Steno in a Day with AI"
 date: 2026-08-10
-description: "Coding used to be the bottleneck in building software. Now it's everything around the code — starting with feedback. Here's how I built Steno, a tool for capturing feedback with perfect fidelity, in a day with Claude."
+description: "How I built Steno — a tool that captures feedback with perfect fidelity — in a day with Claude, and why feedback is the new bottleneck AI hasn't solved yet."
 tags: ["ai", "claude", "tools", "engineering"]
 draft: false
 ---
@@ -24,7 +24,7 @@ It's a small pill that sits in the corner of our development environments. It ne
 
 While you talk, it captures everything around what you're saying: the page you're on, the elements you click, screenshots, network and console errors, all lined up against your voice on a single timeline. It stamps who's reviewing and which branch they're on, so there's never a question of what version the feedback is about. You tag each point as you go, and when you stop it compiles the whole session into one file you can hand to an engineer or feed straight back to an AI agent to start making the changes.
 
-The result: bugs get identified and reported faster, and the product team gets its feedback into the app faster.
+The result: bugs get found and reported faster, and feedback reaches the app faster too.
 
 ## How I actually built it
 
