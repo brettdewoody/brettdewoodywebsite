@@ -8,7 +8,7 @@ draft: false
 
 Coding used to be the blocker. It isn't anymore. Claude can implement a feature and turn around changes faster than we can review them, so the slow part of building software has quietly moved somewhere else — to the steps around the code. Reviewing it. Giving feedback. Getting that feedback into a shape something can act on. If those steps still run at human speed, they become the new bottleneck.
 
-Feedback is the one that bugged me most, so it's where I started. The result is a tool I built called Steno.
+Feedback is the one that bugged me most, so it's where I started. The result is a tool I built at Legatics called Steno.
 
 ## The problem
 
@@ -41,7 +41,7 @@ The best part was the feedback loop while building. I gave Claude the same kind 
 
 ## Shipping and iterating
 
-I put it into real use quickly. One of our team started using it to record feedback on live workstreams, and based on how she used it I added the ability to move the widget out of the way, drop in text notes, draw annotations on the screen, and see the transcript live so it can be pasted straight into an AI agent. Tight loop: ship, watch someone use it, improve it, repeat.
+I put it into real use quickly. A teammate started using it to record feedback on live workstreams, and based on how they used it I added the ability to move the widget out of the way, drop in text notes, draw annotations on the screen, and see the transcript live so it can be pasted straight into an AI agent. Tight loop: ship, watch someone use it, improve it, repeat.
 
 ## The bigger point
 
