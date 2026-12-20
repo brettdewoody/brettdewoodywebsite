@@ -24,7 +24,9 @@ We didn't start with the agent. Over the past year we documented how we build so
 
 We experimented a lot along the way, and some of it didn't work:
 
-<!-- TODO(Brett): add 2-3 real experiments that didn't work, one or two sentences each: what we tried, what went wrong, what we changed. -->
+- **Tasks that were too big.** At first we gave the agent large tasks. It produced big changes, and then we had to learn what it had built, which took a lot of back and forth and fixing. We narrowed the scope to somewhat smaller tasks, though still large chunks of work.
+
+<!-- TODO(Brett): add 1-2 more real experiments that didn't work, one or two sentences each: what we tried, what went wrong, what we changed. -->
 
 The agent follows the process we ended up with, and we keep improving it.
 
