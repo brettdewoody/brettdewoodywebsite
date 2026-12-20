@@ -6,9 +6,10 @@ interface Props {
   date: Date;
   description: string;
   tags?: string[];
+  linkedinUrl?: string;
 }
 
-const { title, date, description, tags = [] } = Astro.props;
+const { title, date, description, tags = [], linkedinUrl } = Astro.props;
 
 const formattedDate = date.toLocaleDateString('en-US', {
   year: 'numeric',
@@ -37,6 +38,15 @@ const formattedDate = date.toLocaleDateString('en-US', {
 
     <div class="post-body container">
       <slot />
+
+      {linkedinUrl && (
+        <aside class="linkedin-callout neon-card">
+          <p>This post expands on something I shared on LinkedIn.</p>
+          <a href={linkedinUrl} target="_blank" rel="noopener noreferrer">
+            Read and discuss the LinkedIn post ↗
+          </a>
+        </aside>
+      )}
     </div>
   </article>
 </Base>
@@ -163,6 +173,29 @@ const formattedDate = date.toLocaleDateString('en-US', {
 
   .post-body :global(li) {
     margin-bottom: 0.4rem;
+  }
+
+  .linkedin-callout {
+    margin-top: 3rem;
+    padding: 1.4rem 1.6rem;
+  }
+
+  .linkedin-callout p {
+    margin: 0 0 0.6rem;
+    color: var(--color-muted);
+    font-size: 1rem;
+  }
+
+  .linkedin-callout a {
+    font-family: var(--font-display);
+    font-size: 0.8rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--color-neon-cyan);
+  }
+
+  .linkedin-callout a:hover {
+    text-shadow: 0 0 8px var(--color-neon-cyan);
   }
 
   .post-body :global(hr) {
